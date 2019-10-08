@@ -12,4 +12,4 @@ The Australian Integrated Marine Observing System (IMOS) Animal Tracking Facilit
 and are subjected to a location quality control process every 24 h to account for well-known errors in Argos Satellite-based location data. . The data are publicly available from the Australian Ocean Data Node .
 
 # Why use this case?
-The IMOS ATF data are publicly available (<https://portal.aodn.org.au/search>), free to use (with attribution), have been subject to some standardization and include at least minimal metadata.
+The IMOS ATF data are publicly available (<https://portal.aodn.org.au/search>), free to use (with attribution), have been subject to some standardization and include at least minimal metadata. The Argos satellite-based locations are known to be error-prone, requiring model-based quality control. The IMOS-ATF is in the process of implementing a near real-time location quality control, which appends "corrected" locations to the original machine-observed locations as well as the behavioural and physical measurement events.
