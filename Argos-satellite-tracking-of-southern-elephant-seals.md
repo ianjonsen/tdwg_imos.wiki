@@ -11,7 +11,7 @@ The Australian Integrated Marine Observing System (IMOS) Animal Tracking Facilit
 # Why use this case?
 The IMOS ATF data are publicly available (<https://portal.aodn.org.au/search>), free to use (with attribution), have been subject to some standardization and include at least minimal metadata. The Argos satellite-based locations are known to be error-prone, requiring model-based quality control. The IMOS-ATF is implementing a near real-time location quality control process, which appends "corrected" locations to the original machine-observed location data as well as to the behavioural and physical measurement events. 
 
-These data are representative of a large portion of marine animal tracking data, making them appropriate for testing proposed DwC formats. The need for quality control, both in the location and physical measurements and in both near real-time and delayed-mode, poses an interesting challenge for DwC - possibly requiring a new basis of record class.
+These data are representative of a large portion of marine animal tracking data, making them appropriate for testing proposed DwC formats. The need for quality control, both in the location and physical measurements and in both near real-time and delayed-mode, poses an interesting challenge for DwC - possibly requiring a new basisOfRecord class.
 
 The data comprise:
 * measurements from location sensors (Argos) and from other bio-logging sensors (conductivity, temperature, depth, wet/dry)
