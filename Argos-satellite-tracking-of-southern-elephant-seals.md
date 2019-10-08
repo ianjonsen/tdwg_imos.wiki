@@ -1,7 +1,6 @@
 IN PROGRESS - to be completed by @ianjonsen
 
 # Introduction
-**
 
 * Rob Harcourt - IMOS ATF Facility Leader (<robert.harcourt@mq.edu.au>)
 * Clive McMahon - IMOS ATF Animal Satellite Tagging Manager (<clive.mcmahon@utas.edu.au>)
